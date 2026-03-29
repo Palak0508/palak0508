@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Palak 👋
+ Branch: CSE Core 
+ Year: First Year  
 
-<!--
-**Palak0508/palak0508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a first-year Computer Science student, and I hope to learn programming and build strong problem-solving skills.
+Currently working on improving my coding skills and building small projects  
+Learning Data Structures & Algorithms and Web Development  
+Looking to collaborate on beginner-friendly and open-source projects  
+Looking for guidance on advanced DSA and real-world problem solving  
+You can ask me about C++, programming basics, and student life    
+Fun fact: I enjoy solving problems and learning something new every day  
